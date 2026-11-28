@@ -1,0 +1,6 @@
+# Models used by the orchestrator.
+# primary: normal tasks. complex: multi-step tasks. fallback: used after MAX_RETRIES failures.
+model_config:
+  primary: claude-sonnet-4-6
+  complex: claude-opus-4-6
+  fallback: minimax:m2.5:cloud

@@ -1,0 +1,32 @@
+# Secrets: never commit
+.env
+.secrets/
+.sessions/
+.state/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Vault: ship only the handbook and dashboard
+AI_Employee_Vault/*
+!AI_Employee_Vault/Company_Handbook.md
+!AI_Employee_Vault/Dashboard.md
+
+# Local overrides
+config/gmail_skip.json
+.claude/settings.local.json
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

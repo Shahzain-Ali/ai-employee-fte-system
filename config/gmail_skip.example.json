@@ -1,0 +1,4 @@
+{
+  "domains": ["yourbank.com", "newsletter.example.com"],
+  "senders": ["alerts@yourbank.com"]
+}

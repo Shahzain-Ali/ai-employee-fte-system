@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "fte-email": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "src/mcp/email_server.py"],
+      "env": {}
+    },
+    "fte-odoo": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "src/mcp/odoo_server.py"],
+      "env": {}
+    },
+    "fte-whatsapp": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "src/mcp/whatsapp_server.py"],
+      "env": {}
+    }
+  }
+}
