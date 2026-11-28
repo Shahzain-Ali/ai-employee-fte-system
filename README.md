@@ -158,7 +158,7 @@ In development, not in this release: social media posting, a weekly CEO briefing
 
 ## Author
 
-Built by **Shahzain Ali**, AI Automation Engineer at Agentive Solutions.
+Built by **Shahzain Ali**, AI Automation Engineer · Founder, Agentive Solutions.
 [Portfolio](https://shahzainaliportfolio-website-vert.vercel.app/) · [YouTube](https://youtube.com/@SolutionsWithShahzain) · [GitHub](https://github.com/Shahzain-Ali)
 
 MIT License.
