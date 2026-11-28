@@ -156,6 +156,10 @@ tests/               unit tests
 
 In development, not in this release: social media posting, a weekly CEO briefing, and cloud deployment for always-on use.
 
+### About this repository
+
+Development happens in a separate private repository (February to July 2026, 95 commits), with a written spec before each stage. This public repository holds tested releases only, without local configuration or work in progress. Its history starts at v1.0.
+
 ## Author
 
 Built by **Shahzain Ali**, AI Automation Engineer · Founder, Agentive Solutions.
